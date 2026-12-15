@@ -45,22 +45,22 @@ const fresh = {
   showHtml: false,
 };
 
+const LIVE_OP_BY_STAGE: Record<string, string | undefined> = {
+  hydrate: "attach",
+  update: "commit",
+  reconcile: "hydrate",
+  cart: "cart",
+  selective: "header",
+};
+
 /** The first moment React handlers exist; clicks counted before it are discarded on rewind. */
 function liveAt(stages: Sim["stages"]) {
   for (const s of stages) {
-    const op =
-      s.id === "hydrate"
-        ? "attach"
-        : s.id === "update"
-          ? "commit"
-          : s.id === "reconcile"
-            ? "hydrate"
-            : s.id === "cart"
-              ? "cart"
-              : s.id === "selective"
-                ? "header"
-                : null;
-    if (op) return s.offset + s.ops.find((o) => o.id === op)!.end;
+    const op = LIVE_OP_BY_STAGE[s.id];
+    if (op) {
+      const liveOp = s.ops.find((o) => o.id === op);
+      if (liveOp) return s.offset + liveOp.end;
+    }
   }
   return 0;
 }
