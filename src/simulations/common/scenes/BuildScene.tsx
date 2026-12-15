@@ -8,7 +8,7 @@ import {
   HtmlLayers,
   ServerRack,
 } from "../../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 
 const B: Point = [170, 400],
   DB: Point = [470, 250],

@@ -4,7 +4,7 @@ import { Topbar } from "./components/layout/Topbar";
 import { Sidebar } from "./components/layout/Sidebar";
 import { Inspector } from "./components/layout/Inspector";
 import { Timeline } from "./components/layout/Timeline";
-import { SimulationCanvas } from "./components/simulation/SimulationCanvas";
+import { SimulationCanvas } from "./simulations/components/SimulationCanvas";
 import { useKeyboard, usePlayback } from "./hooks/useSimulation";
 import { useTheme } from "./store/themeStore";
 import { useSim } from "./store/simulationStore";

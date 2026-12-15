@@ -1,6 +1,6 @@
 import { lerp, clamp, type Frame } from "../../../engine/simulationEngine";
 import { C, Fade, Hot, mix, Plate, T } from "../../../components/illustrations/primitives";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import { useSim } from "../../../store/simulationStore";
 import type { Point } from "../../../engine/packetEngine";
 import { Overlap } from "./shared";

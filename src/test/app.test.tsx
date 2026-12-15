@@ -2,7 +2,7 @@ import { describe, expect, it } from "vite-plus/test";
 import App from "../App";
 import { DEFAULTS } from "../engine/metrics";
 import { useSim } from "../store/simulationStore";
-import { click, render } from "../test/test-utils";
+import { click, render } from "./test-utils";
 
 describe("application components", () => {
   it("renders the application shell and its primary regions", () => {

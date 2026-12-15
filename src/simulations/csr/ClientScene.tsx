@@ -13,7 +13,7 @@ import {
 } from "../../components/illustrations/primitives";
 import { BrowserWindow } from "../../components/illustrations/infrastructure";
 import { ProductPage } from "../../components/illustrations/page";
-import { ConnectionPath } from "../../components/simulation/Packet";
+import { ConnectionPath } from "../components/Packet";
 
 const NODES = [
   { n: "App", x: 250, y: 130 },

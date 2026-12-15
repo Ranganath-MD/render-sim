@@ -19,7 +19,7 @@ import {
   MemoryCache,
   ServerRack,
 } from "../../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import type { Point } from "../../../engine/packetEngine";
 
 export default function ServerScene({ f, t }: Readonly<{ f: Frame; t: number }>) {

@@ -7,7 +7,7 @@ import {
   Database,
   ServerRack,
 } from "../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../components/Packet";
 
 const BR: Point = [262, 480],
   CD: Point = [470, 480],

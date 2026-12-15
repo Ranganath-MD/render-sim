@@ -9,7 +9,7 @@ import {
   Plate,
   T,
 } from "../../../components/illustrations/primitives";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import { Overlap } from "./shared";
 
 type Seg = [number, number, "parse" | "load" | "run" | "block"];

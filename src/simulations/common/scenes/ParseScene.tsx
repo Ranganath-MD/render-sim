@@ -1,7 +1,7 @@
 import type { Frame } from "../../../engine/simulationEngine";
 import { DOM_NODES, HTML_TEXT } from "../../../data/document";
 import { C, Chip, Fade, Hot, Plate, T } from "../../../components/illustrations/primitives";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import { DomTree, Overlap } from "./shared";
 
 const bytes = [...new TextEncoder().encode(HTML_TEXT.slice(0, 64))].map((b) =>

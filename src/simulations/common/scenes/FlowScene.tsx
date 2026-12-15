@@ -8,7 +8,7 @@ import {
   Database,
   ServerRack,
 } from "../../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import { PRODUCT } from "../../../data/document";
 
 const POS: Record<Actor, Point> = {

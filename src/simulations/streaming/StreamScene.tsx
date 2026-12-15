@@ -3,7 +3,7 @@ import type { Point } from "../../engine/packetEngine";
 import { useSim } from "../../store/simulationStore";
 import { C, Chip, Edge, Hot, Plate, T } from "../../components/illustrations/primitives";
 import { BrowserWindow } from "../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../components/Packet";
 import { PageSections, reached, type Sec } from "../common/scenes/shared";
 
 const WIRE: Point[] = [

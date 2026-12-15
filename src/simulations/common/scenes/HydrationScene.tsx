@@ -4,7 +4,7 @@ import { PRODUCT } from "../../../data/document";
 import { C, Chip, Fade, Hot, mix, Plate, T } from "../../../components/illustrations/primitives";
 import { BrowserWindow } from "../../../components/illustrations/infrastructure";
 import { ProductPage } from "../../../components/illustrations/page";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 
 const DOM = [
   { id: "root", tag: "div#root", x: 520, y: 130 },

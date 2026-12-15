@@ -14,7 +14,7 @@ import {
 } from "../../components/illustrations/primitives";
 import { BrowserWindow, Database, ServerRack } from "../../components/illustrations/infrastructure";
 import { ProductPage } from "../../components/illustrations/page";
-import { ConnectionPath, Packet } from "../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../components/Packet";
 
 const NODES = [
   { n: "App", x: 270, y: 90, c: false },

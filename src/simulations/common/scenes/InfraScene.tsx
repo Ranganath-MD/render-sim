@@ -11,7 +11,7 @@ import {
   ReverseProxy,
   ServerRack,
 } from "../../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 
 const Y = 560;
 const B: Point = [330, Y - 40],

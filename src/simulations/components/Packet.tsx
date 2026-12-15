@@ -1,6 +1,6 @@
 import { pointAlong, toPath, type Point } from "../../engine/packetEngine";
 import type { DataType } from "../../types/simulation";
-import { C, mix, T } from "../illustrations/primitives";
+import { C, mix, T } from "../../components/illustrations/primitives";
 
 export const DATA_COLOR: Record<DataType, string> = {
   http: C.net,

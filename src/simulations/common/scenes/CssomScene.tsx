@@ -12,7 +12,7 @@ import {
   T,
 } from "../../../components/illustrations/primitives";
 import { ServerRack } from "../../../components/illustrations/infrastructure";
-import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
+import { ConnectionPath, Packet } from "../../components/Packet";
 import { DomTree, Overlap } from "./shared";
 import type { Point } from "../../../engine/packetEngine";
 

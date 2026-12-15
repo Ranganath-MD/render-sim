@@ -13,7 +13,7 @@ import {
 } from "./infrastructure";
 import { ProductPage } from "./page";
 import { C, Chip, Edge, Fade, Hot, IsoBox, Plate, T } from "./primitives";
-import { ConnectionPath, Packet } from "../simulation/Packet";
+import { ConnectionPath, Packet } from "../../simulations/components/Packet";
 import { click, render } from "../../test/test-utils";
 import { useSim } from "../../store/simulationStore";
 

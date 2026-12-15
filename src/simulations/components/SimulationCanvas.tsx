@@ -4,21 +4,21 @@ import { useSim, useStageIndex } from "../../store/simulationStore";
 import { clamp, frameOf, type Frame } from "../../engine/simulationEngine";
 import { useReducedMotionPref } from "../../hooks/useSimulation";
 import type { SceneId } from "../../types/simulation";
-import InfraScene from "../../simulations/common/scenes/InfraScene";
-import ServerScene from "../../simulations/common/scenes/ServerScene";
-import ParseScene from "../../simulations/common/scenes/ParseScene";
-import CssomScene from "../../simulations/common/scenes/CssomScene";
-import JsScene from "../../simulations/common/scenes/JsScene";
-import CrpScene from "../../simulations/common/scenes/CrpScene";
-import HydrationScene from "../../simulations/common/scenes/HydrationScene";
-import FinalScene from "../../simulations/common/scenes/FinalScene";
-import FlowScene from "../../simulations/common/scenes/FlowScene";
-import BuildScene from "../../simulations/common/scenes/BuildScene";
-import ClientScene from "../../simulations/csr/ClientScene";
-import IsrScene from "../../simulations/isr/IsrScene";
-import StreamScene from "../../simulations/streaming/StreamScene";
-import RscScene from "../../simulations/rsc/RscScene";
-import HybridScene from "../../simulations/hybrid/HybridScene";
+import InfraScene from "../common/scenes/InfraScene";
+import ServerScene from "../common/scenes/ServerScene";
+import ParseScene from "../common/scenes/ParseScene";
+import CssomScene from "../common/scenes/CssomScene";
+import JsScene from "../common/scenes/JsScene";
+import CrpScene from "../common/scenes/CrpScene";
+import HydrationScene from "../common/scenes/HydrationScene";
+import FinalScene from "../common/scenes/FinalScene";
+import FlowScene from "../common/scenes/FlowScene";
+import BuildScene from "../common/scenes/BuildScene";
+import ClientScene from "../csr/ClientScene";
+import IsrScene from "../isr/IsrScene";
+import StreamScene from "../streaming/StreamScene";
+import RscScene from "../rsc/RscScene";
+import HybridScene from "../hybrid/HybridScene";
 
 const SCENES: Record<SceneId, ComponentType<{ f: Frame; t: number }>> = {
   infra: InfraScene,
