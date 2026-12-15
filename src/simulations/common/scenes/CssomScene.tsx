@@ -16,7 +16,7 @@ import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
 import { DomTree, Overlap } from "./shared";
 import type { Point } from "../../../engine/packetEngine";
 
-export default function CssomScene({ f, t }: { f: Frame; t: number }) {
+export default function CssomScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const path: Point[] = [
     [150, 150],
     [150, 390],

@@ -22,7 +22,7 @@ const TOKENS = [
   "</h1>",
 ];
 
-export default function ParseScene({ f }: { f: Frame }) {
+export default function ParseScene({ f }: Readonly<{ f: Frame }>) {
   const nBytes = Math.ceil(f.p("bytes") * 40);
   const chars = HTML_TEXT.slice(0, Math.round(f.p("decode") * 92)).split("\n");
   const nTok = Math.ceil(f.p("tokens") * TOKENS.length);

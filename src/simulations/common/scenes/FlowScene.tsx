@@ -20,7 +20,7 @@ const POS: Record<Actor, Point> = {
 };
 
 /** Generic "who talks to whom" scene driven entirely by the stage's flow spec. */
-export default function FlowScene({ f, t }: { f: Frame; t: number }) {
+export default function FlowScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const flow = f.stage.flow!;
   const used = new Set<Actor>(["browser"]);
   flow.packets.forEach((p) => {

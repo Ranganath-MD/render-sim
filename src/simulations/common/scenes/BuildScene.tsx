@@ -17,7 +17,7 @@ const B: Point = [170, 400],
 const FILE_NAMES = ["products.html", "products.json", "client.js", "app.css"];
 const COMPS = ["App", "Header", "ProductPage", "Footer"];
 
-export default function BuildScene({ f, t }: { f: Frame; t: number }) {
+export default function BuildScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const isr = useSim((s) => s.strategy === "isr");
   const deploy = f.stage.id === "deploy";
   const exec = deploy ? 1 : f.p("exec"),

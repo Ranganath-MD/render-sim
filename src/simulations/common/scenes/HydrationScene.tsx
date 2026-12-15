@@ -25,7 +25,7 @@ const FIBERS = [
   { n: "Footer", x: 925, y: 550, host: "footer" },
 ];
 
-export default function HydrationScene({ f, t }: { f: Frame; t: number }) {
+export default function HydrationScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const mismatch = useSim((s) => s.mismatch);
   const built = Math.ceil(f.p("tree") * FIBERS.length);
   const matched = Math.floor(f.p("match") * FIBERS.length);

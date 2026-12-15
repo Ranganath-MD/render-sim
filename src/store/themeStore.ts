@@ -10,7 +10,7 @@ function initial(): Theme {
   } catch {
     /* storage unavailable */
   }
-  return "dark";
+  return "light";
 }
 
 export const useTheme = create<{ theme: Theme; flip: () => void }>((set, get) => ({

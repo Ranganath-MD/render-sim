@@ -22,7 +22,7 @@ import {
 import { ConnectionPath, Packet } from "../../../components/simulation/Packet";
 import type { Point } from "../../../engine/packetEngine";
 
-export default function ServerScene({ f, t }: { f: Frame; t: number }) {
+export default function ServerScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   if (f.stage.id === "receive") return <Receive f={f} />;
   if (f.stage.id === "data") return <Data f={f} t={t} />;
   if (f.stage.id === "render") return <Render f={f} />;
@@ -38,7 +38,7 @@ const STATIONS = [
   { k: "ctx", name: "Request context", out: ["params", "user", "headers"] },
 ];
 
-function Glyph({ k, p }: { k: string; p: number }) {
+function Glyph({ k, p }: Readonly<{ k: string; p: number }>) {
   const s = { stroke: p > 0 ? C.accent : C.muted, fill: "none" };
   if (k === "parse")
     return (

@@ -5,13 +5,15 @@ import { C, mix, T } from "./primitives";
 
 function getClickStatus(live: boolean, cart: number, ignored: number) {
   if (live) {
-    return cart > 0
-      ? `React handled ${cart} click${cart > 1 ? "s" : ""}`
-      : "Handler connected. Click it.";
+    if (cart > 0) {
+      return `React handled ${cart} click${cart > 1 ? "s" : ""}`;
+    }
+    return "Handler connected. Click it.";
   }
-  return ignored > 0
-    ? `${ignored} click${ignored > 1 ? "s" : ""}: nothing happened`
-    : "Try clicking it now";
+  if (ignored > 0) {
+    return `${ignored} click${ignored > 1 ? "s" : ""}: nothing happened`;
+  }
+  return "Try clicking it now";
 }
 
 /** The rendered product page. When `live` is false the button is only pixels: no React handler. */

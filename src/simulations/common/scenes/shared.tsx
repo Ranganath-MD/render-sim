@@ -12,7 +12,7 @@ export function DomTree({
   small = false,
   flag,
   dimHidden = false,
-}: {
+}: Readonly<{
   x: number;
   y: number;
   w: number;
@@ -21,7 +21,7 @@ export function DomTree({
   small?: boolean;
   flag?: string;
   dimHidden?: boolean;
-}) {
+}>) {
   const at = (n: (typeof DOM_NODES)[number]): [number, number] => [x + n.x * w, y + n.y * h];
   return (
     <g>

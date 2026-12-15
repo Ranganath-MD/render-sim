@@ -64,7 +64,7 @@ const LANES: { name: string; html: Seg[]; js: Seg[]; note: string; used?: boolea
 const FILL = { parse: C.html, load: C.net, run: C.js, block: C.error };
 const sx = (u: number) => 190 + (u / 110) * 700;
 
-export default function JsScene({ f }: { f: Frame }) {
+export default function JsScene({ f }: Readonly<{ f: Frame }>) {
   const u = f.p("modes") * 110;
   const steps = [
     { k: "download", n: "Download", x: 150 },

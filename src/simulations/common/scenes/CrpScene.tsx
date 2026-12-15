@@ -58,7 +58,7 @@ const LINKS: [string, Point[]][] = [
 ];
 
 /** A miniature of the page: used by layout, raster and the final screen. */
-function Mini({ fill = 1 }: { fill?: number }) {
+function Mini({ fill = 1 }: Readonly<{ fill?: number }>) {
   const parts: [number, number, number, number, string][] = [
     [0, 0, 160, 22, C.net],
     [10, 30, 90, 16, C.text],
@@ -84,7 +84,7 @@ function Mini({ fill = 1 }: { fill?: number }) {
   );
 }
 
-export default function CrpScene({ f, t }: { f: Frame; t: number }) {
+export default function CrpScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const iso = useSim((s) => s.view === "iso");
   const boxes: [number, number, number, number, string][] = [
     [0, 0, 160, 22, "header"],

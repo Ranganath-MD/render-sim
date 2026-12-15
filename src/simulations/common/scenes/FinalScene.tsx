@@ -4,7 +4,7 @@ import { C, Hot, mix, Plate, T } from "../../../components/illustrations/primiti
 import { BrowserWindow } from "../../../components/illustrations/infrastructure";
 import { ProductPage } from "../../../components/illustrations/page";
 
-export default function FinalScene({ f }: { f: Frame }) {
+export default function FinalScene({ f }: Readonly<{ f: Frame }>) {
   const m = useSim((s) => s.m);
   const strategy = useSim((s) => s.strategy);
   const csr = strategy === "csr";
