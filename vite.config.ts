@@ -13,5 +13,8 @@ export default defineConfig({
     rules: { "vite-plus/prefer-vite-plus-imports": "error" },
     options: { typeAware: true, typeCheck: true },
   },
+  test: {
+    environment: "happy-dom",
+  },
   plugins: lazyPlugins(() => [react(), tailwindcss(), viteSingleFile()]),
 });

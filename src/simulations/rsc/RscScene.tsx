@@ -80,7 +80,7 @@ function Tree({ count, glow }: { count: number; glow: boolean }) {
   );
 }
 
-export default function RscScene({ f, t }: { f: Frame; t: number }) {
+export default function RscScene({ f, t }: Readonly<{ f: Frame; t: number }>) {
   const id = f.stage.id;
   const { params, m } = useSim.getState();
   const cart = useSim((s) => s.cart);
